@@ -1,0 +1,62 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="topBase" x1="0" y1="0" x2="1600" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6"></stop>
+      <stop offset="0.4" stop-color="#2563EB"></stop>
+      <stop offset="1" stop-color="#60A5FA"></stop>
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0" y1="120" x2="1600" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0.95"></stop>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0.8"></stop>
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0" y1="180" x2="1600" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#93C5FD" stop-opacity="0.85"></stop>
+      <stop offset="1" stop-color="#BFDBFE" stop-opacity="0.72"></stop>
+    </linearGradient>
+
+    <linearGradient id="wave3" x1="0" y1="260" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DBEAFE" stop-opacity="0.82"></stop>
+      <stop offset="1" stop-color="#E0F2FE" stop-opacity="0.7"></stop>
+    </linearGradient>
+
+    <linearGradient id="fadeWhite" x1="0" y1="260" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFF"></stop>
+      <stop offset="1" stop-color="#FFFFFF"></stop>
+    </linearGradient>
+
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"></feGaussianBlur>
+    </filter>
+  </defs>
+
+  <!-- White base -->
+  <rect width="1600" height="900" fill="url(#fadeWhite)"></rect>
+
+  <!-- Stronger top band -->
+  <rect width="1600" height="250" fill="url(#topBase)"></rect>
+
+  <!-- Main wave layers -->
+  <path d="M0 70C180 140 330 170 520 150C730 128 850 40 1050 34C1260 28 1420 95 1600 40V280H0V70Z" fill="url(#wave1)"></path>
+
+  <path d="M0 145C220 220 430 215 650 135C860 60 1040 66 1240 118C1380 154 1490 182 1600 165V360H0V145Z" fill="url(#wave2)"></path>
+
+  <path d="M0 285C230 315 450 275 660 195C915 98 1140 102 1350 164C1458 196 1538 228 1600 210V505H0V285Z" fill="url(#wave3)"></path>
+
+  <!-- Smooth white lower blend -->
+  <path d="M0 500C260 520 510 480 760 385C1030 282 1280 258 1600 330V900H0V500Z" fill="url(#fadeWhite)"></path>
+
+  <!-- Thin elegant lines -->
+  <path d="M0 96C170 175 350 185 560 152C760 120 900 46 1080 44C1260 42 1435 112 1600 72" stroke="white" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"></path>
+
+  <path d="M0 170C220 252 440 248 660 164C880 80 1070 86 1288 136C1410 164 1510 186 1600 180" stroke="white" stroke-opacity="0.72" stroke-width="2.2" stroke-linecap="round"></path>
+
+  <!-- Soft glow accents -->
+  <circle cx="250" cy="165" r="42" fill="#93C5FD" fill-opacity="0.18" filter="url(#softBlur)"></circle>
+  <circle cx="980" cy="130" r="34" fill="#BFDBFE" fill-opacity="0.14" filter="url(#softBlur)"></circle>
+  <circle cx="1325" cy="110" r="28" fill="#60A5FA" fill-opacity="0.12" filter="url(#softBlur)"></circle>
+
+  <!-- Very soft lower transition haze -->
+  <ellipse cx="760" cy="520" rx="440" ry="120" fill="#DBEAFE" fill-opacity="0.18" filter="url(#softBlur)"></ellipse>
+</svg>

@@ -1,0 +1,137 @@
+/**
+ * Standardized CTA Button Styles
+ * Based on the reference button: "Rezerviraj termin već danas"
+ *
+ * Features:
+ * - Gradient background with smooth color transition on hover
+ * - Pop-up scale effect (105% on hover)
+ * - Enhanced shadow on hover
+ * - 500ms smooth transitions
+ */
+
+/* PRIMARY CTA BUTTON - Main Actions (Teal/Cyan Gradient) */
+.cta-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: linear-gradient(to right, #14B8A6, #06B6D4);
+  color: white;
+  font-weight: 700;
+  padding: 1.25rem 2.5rem;
+  border-radius: 1rem;
+  transition: all 500ms;
+  box-shadow: 0 25px 50px -12px rgba(20, 184, 166, 0.3);
+  overflow: hidden;
+}
+
+.cta-primary:hover {
+  box-shadow: 0 25px 50px -12px rgba(20, 184, 166, 0.5);
+  transform: scale(1.05);
+}
+
+/* Overlay for color transition effect */
+.cta-primary-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #22D3EE, #3B82F6);
+  opacity: 0;
+  transition: opacity 500ms;
+}
+
+.cta-primary:hover .cta-primary-overlay {
+  opacity: 1;
+}
+
+/* Content wrapper - ensures text stays above overlay */
+.cta-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* SECONDARY CTA BUTTON - Alternative Actions (Outlined/Glass) */
+.cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  color: white;
+  font-weight: 600;
+  padding: 1.25rem 2rem;
+  border-radius: 1rem;
+  transition: all 500ms;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.cta-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* TERTIARY CTA BUTTON - High Contrast (Solid White) */
+.cta-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: white;
+  color: #0F766E;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  transition: all 500ms;
+}
+
+.cta-white:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05);
+}
+
+/* SMALL VARIANT - Compact version for tight spaces */
+.cta-small {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+}
+
+/* ICON ANIMATIONS */
+.cta-icon-arrow {
+  transition: transform 300ms;
+}
+
+.cta-primary:hover .cta-icon-arrow,
+.cta-secondary:hover .cta-icon-arrow,
+.cta-white:hover .cta-icon-arrow {
+  transform: translateX(0.25rem);
+}
+
+/* DISABLED STATE */
+.cta-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cta-disabled:hover {
+  transform: scale(1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/*
+ * Usage Example:
+ *
+ * <a href="#" class="cta-primary">
+ *   <span class="cta-primary-overlay"></span>
+ *   <span class="cta-content">
+ *     <svg>...</svg>
+ *     Button Text
+ *   </span>
+ * </a>
+ */
